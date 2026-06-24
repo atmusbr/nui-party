@@ -344,7 +344,8 @@ onMounted(() => {
           Tem certeza que deseja expulsar
           <span
             :class="['font-bold', theme.grayscale ? 'text-white' : 'text-main']"
-            >#{{ settings.kicking.passport }} - {{ settings.kicking.name }}</span
+            >#{{ settings.kicking.passport }} -
+            {{ settings.kicking.name }}</span
           >?
         </p>
         <button
